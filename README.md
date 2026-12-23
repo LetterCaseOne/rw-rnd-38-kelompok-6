@@ -4,9 +4,9 @@ Website CRUD sederhana untuk mencatat dan mengelola feedback peserta acara BNCC.
 
 ## Anggota kelompok
 
-- Jonathan — [Pembagian tugas]
-- Keenan — [Pembagian tugas]
-- Richie — [Pembagian tugas]
+- Jonathan — Backend
+- Keenan — Backend
+- Richie — Frontend
 
 ## Cara menjalankan
 
@@ -36,10 +36,8 @@ Data terdiri dari id (otomatis), name, eventName, rating (1–5), comment (opsio
 
 **Feedback Form**
 
-Tambahkan screenshot form setelah menjalankan website secara lokal.
+<img width="959" height="413" alt="image" src="https://github.com/user-attachments/assets/a6d7cf5b-748a-40ae-a61d-988aa4079ffb" />
 
 **Admin Panel**
 
-Tambahkan screenshot admin setelah menjalankan website secara lokal.
-
-Data awal merupakan contoh fiktif. Untuk demo lokal saja; admin tidak menggunakan login sesuai instruksi tugas.
+<img width="959" height="413" alt="image" src="https://github.com/user-attachments/assets/84ba493e-856b-4e08-b43a-9e4494199463" />
