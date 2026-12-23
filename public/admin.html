@@ -7,25 +7,14 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <nav class="nav">
-      <a class="brand" href="index.html">BNCC <span>Event Feedback</span></a>
-      <div class="links"><a href="index.html">Feedback</a><a class="active" href="admin.html">Admin</a></div>
-    </nav>
-  </header>
+  <nav>
+    <strong>BNCC</strong>
+    <a href="index.html">Feedback</a>
+    <a href="admin.html" aria-current="page">Admin</a>
+  </nav>
   <main class="admin-page">
-    <section class="intro">
-      <p class="eyebrow">BNCC 38 · Research and Development</p>
-      <h1>Kelola feedback</h1>
-      <p>Lihat masukan peserta, perbarui status, dan hapus feedback.</p>
-    </section>
-    <section class="stats">
-      <div class="stat"><span>Total feedback</span><strong id="total">0</strong></div>
-      <div class="stat"><span>Open</span><strong id="open-count">0</strong></div>
-      <div class="stat"><span>Resolved</span><strong id="resolved-count">0</strong></div>
-    </section>
-    <section class="panel admin-panel">
-      <div class="toolbar"><h2>Daftar feedback</h2><select id="filter" aria-label="Filter status"><option value="all">Semua status</option><option value="open">Open</option><option value="resolved">Resolved</option></select></div>
+    <section class="panel">
+      <div class="toolbar"><h1>Daftar feedback</h1><select id="filter" aria-label="Filter status"><option value="all">Semua status</option><option value="open">Open</option><option value="resolved">Resolved</option></select></div>
       <p id="message" role="status" class="message" hidden></p>
       <div class="table-wrap">
         <table>
@@ -36,7 +25,6 @@
       <p class="empty" id="empty" hidden>Belum ada feedback.</p>
     </section>
   </main>
-  <footer>BNCC Internal Event Feedback System</footer>
   <script src="admin.js"></script>
 </body>
 </html>

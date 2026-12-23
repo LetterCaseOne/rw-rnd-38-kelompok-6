@@ -18,9 +18,6 @@ function cell(row, value) {
 }
 
 function render() {
-  document.querySelector("#total").textContent = feedback.length;
-  document.querySelector("#open-count").textContent = feedback.filter(item => item.status === "open").length;
-  document.querySelector("#resolved-count").textContent = feedback.filter(item => item.status === "resolved").length;
   const filtered = feedback.filter(item => filter.value === "all" || item.status === filter.value);
   list.replaceChildren();
   empty.hidden = filtered.length !== 0;
