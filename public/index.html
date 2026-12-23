@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BNCC | Event Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="index.html">BNCC <span>Event Feedback</span></a>
+      <div class="links"><a class="active" href="index.html">Feedback</a><a href="admin.html">Admin</a></div>
+    </nav>
+  </header>
+  <main class="form-page">
+    <section class="intro">
+      <p class="eyebrow">BNCC 38 · Research and Development</p>
+      <h1>Bagaimana pengalamanmu?</h1>
+      <p>Bagikan feedback untuk membantu kami meningkatkan kualitas acara BNCC berikutnya.</p>
+    </section>
+    <form id="feedback-form" class="panel">
+      <label for="name">Nama peserta</label>
+      <input id="name" name="name" placeholder="Masukkan nama" required>
+      <label for="eventName">Nama acara</label>
+      <input id="eventName" name="eventName" placeholder="Contoh: Workshop Web Development" required>
+      <fieldset>
+        <legend>Rating acara</legend>
+        <div class="ratings">
+          <label><input type="radio" name="rating" value="1" required><span>1</span></label>
+          <label><input type="radio" name="rating" value="2"><span>2</span></label>
+          <label><input type="radio" name="rating" value="3"><span>3</span></label>
+          <label><input type="radio" name="rating" value="4"><span>4</span></label>
+          <label><input type="radio" name="rating" value="5"><span>5</span></label>
+        </div>
+        <div class="rating-caption"><span>Kurang baik</span><span>Sangat baik</span></div>
+      </fieldset>
+      <label for="comment">Komentar <span class="optional">(opsional)</span></label>
+      <textarea id="comment" name="comment" rows="4" placeholder="Apa yang sudah baik atau masih perlu ditingkatkan?"></textarea>
+      <button type="submit" class="primary">Kirim feedback</button>
+      <p id="message" class="message" role="status" hidden></p>
+    </form>
+  </main>
+  <footer>BNCC Internal Event Feedback System</footer>
+  <script src="form.js"></script>
+</body>
+</html>

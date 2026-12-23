@@ -1,0 +1,26 @@
+[
+  {
+    "id": "3502d712-f6ec-42c3-a332-e196f397b568",
+    "name": "Peserta A",
+    "eventName": "Workshop Web Development",
+    "rating": 5,
+    "comment": "Materi mudah dipahami.",
+    "status": "open"
+  },
+  {
+    "id": "d9a32e74-e135-4e02-87d6-321816c7e3c8",
+    "name": "Peserta B",
+    "eventName": "Seminar UI/UX",
+    "rating": 4,
+    "comment": "Waktu praktik bisa ditambah.",
+    "status": "resolved"
+  },
+  {
+    "id": "d8af5838-e8de-45fc-a728-d070db2f93c5",
+    "name": "Peserta C",
+    "eventName": "Kelas Backend",
+    "rating": 4,
+    "comment": "Contoh API sangat membantu.",
+    "status": "open"
+  }
+]
